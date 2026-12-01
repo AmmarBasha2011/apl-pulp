@@ -1,0 +1,20 @@
+{
+  "name": "pulp",
+  "package": "pulp",
+  "version": "1.0.0",
+  "title": "مكتبة pulp — التحسين الخطي للغة APL",
+  "description": "التحسين الخطي. كلمات عربية للغة APL تلف حزمة pulp.",
+  "entry": "pulp_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pulp"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pulp"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pulp"
+}
